@@ -1,8 +1,8 @@
 {
   "uid": "654252915",
-  "fetched_at_utc": "2026-12-06T18:17:43.100665+00:00",
+  "fetched_at_utc": "2026-12-06T18:18:13.994700+00:00",
   "source": "https://enka.network/api/uid/654252915/",
-  "ttl_seconds": 60,
+  "ttl_seconds": 30,
   "profile": {
     "nickname": "イブ",
     "adventure_rank": 58,
