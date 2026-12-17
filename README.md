@@ -20,3 +20,6 @@ An Obsidian-native, GitHub-versioned control center for developing **multiple in
 **Current state:** Core vault published. External API integrations, paid services, automated research and actual revenue results must be verified separately.
 ## Signal Intelligence (foundation)
 The offline-first [Signal Intelligence skill](02-Agents/Signal%20Intelligence.md) and [research operations guide](08-Research/Signal%20Desk.md) define an evidence-first research desk. Run `python tools/signal_desk.py examples/signal-desk-candidates.json` to ingest reviewed candidate records; run `python -m unittest discover -s tests -v` to check behavior locally. This does **not** provide X search, autonomous monitoring, source verification or a scheduled Bot. External adapters and routine scheduling require separate implementation, testing and approval.
+
+## Related repos
+- **Sprinter / ATLAS handoff pilot & VM setup (Dec 17, 2026):** [existinge/sprinter-handoff-pilot](https://github.com/existinge/sprinter-handoff-pilot), branch `sprinter-p0-local` (private repo; access required). Holds today's December 17, 2026 Contabo Debian/Ubuntu VM setup (`vm/README.md`, `vm/inspect.sh`, `vm/bootstrap.sh`) and the Sprinter P0 / ATLAS handoff pilot, including the detached test trial on `pilot/check-result` and the read-only ATLAS status prototype over SSH.
