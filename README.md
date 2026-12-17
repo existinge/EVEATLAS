@@ -23,3 +23,4 @@ The offline-first [Signal Intelligence skill](02-Agents/Signal%20Intelligence.md
 
 ## Related repos
 - **Sprinter / ATLAS handoff pilot & VM setup (Dec 17, 2026):** [existinge/sprinter-handoff-pilot](https://github.com/existinge/sprinter-handoff-pilot), branch `sprinter-p0-local` (private repo; access required). Holds today's December 17, 2026 Contabo Debian/Ubuntu VM setup (`vm/README.md`, `vm/inspect.sh`, `vm/bootstrap.sh`) and the Sprinter P0 / ATLAS handoff pilot, including the detached test trial on `pilot/check-result` and the read-only ATLAS status prototype over SSH.
+  - **Sprinter VM inter-agent relay guide (draft, Dec 17, 2026):** [04-Operations/sprinter-vm-relay-guide.md](04-Operations/sprinter-vm-relay-guide.md) explains how Eve Bot, Antigravity, and ChatGPT (GPT / Codex) can share this VM as a relay: roles, handoffs, SSH access, and safety rules.
